@@ -21,7 +21,9 @@ else:
     print("ODD")
 ```
 ## Output
+```
 Enter a number: 10
 EVEN
+```
 ## Result
 successfully solved
